@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Day by day – moved</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Stary adres (/dzien-po-dniu/) → nowy (/day-by-day/), z zachowaniem reszty adresu i #…
+    var rest = location.pathname.replace(/^\/dzien-po-dniu\/?/, '');
+    location.replace('/day-by-day/' + rest + location.search + location.hash);
+  </script>
+</head>
+<body style="font-family:system-ui;padding:24px">Day by day moved to <a href="/day-by-day/">kiyoshiee.github.io/day-by-day</a>.</body>
+</html>
